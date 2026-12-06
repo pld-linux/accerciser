@@ -1,12 +1,12 @@
 Summary:	An interactive Python tool for querying accessibility information
 Summary(pl.UTF-8):	Interaktywne narzędzie w Pythonie do pobierania informacji o dostępności
 Name:		accerciser
-Version:	3.48.0
+Version:	3.50.0
 Release:	1
 License:	BSD
 Group:		X11/Applications/Accessibility
-Source0:	https://download.gnome.org/sources/accerciser/3.48/%{name}-%{version}.tar.xz
-# Source0-md5:	11a4eb370315436701bf4bff47e127e8
+Source0:	https://download.gnome.org/sources/accerciser/3.50/%{name}-%{version}.tar.xz
+# Source0-md5:	77afbb843bdbf1984a2ad6551fa0f7bf
 URL:		https://wiki.gnome.org/Apps/Accerciser
 BuildRequires:	AppStream
 BuildRequires:	at-spi2-core-devel >= 2.5.2
